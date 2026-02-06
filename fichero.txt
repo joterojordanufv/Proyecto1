@@ -2,4 +2,10 @@ primera linea de fichero
 segunda linea de fichero
 he actualizado la segunda linea de fichero
 he actualizado la tercera linea de fichero
+<<<<<<< HEAD
 esto es una modificacion desde main
+=======
+esto es la modificacion desde alternativa
+>>>>>>> alternativa
+Hola estoy en el NANO
+
